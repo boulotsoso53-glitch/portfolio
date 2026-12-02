@@ -1,0 +1,15 @@
+/* Portfolio refresh — additions responsives et accessibilité */
+.social-nav{color:#8bc5ff!important;border:1px solid rgba(89,168,255,.35);border-radius:8px;padding:8px 12px}
+.banner-actions{display:flex;gap:12px;flex-wrap:wrap}
+.tech-stack-visual{display:flex;gap:8px;flex-wrap:wrap;padding:4px 0 24px}
+.tech-stack-visual span{border:1px solid rgba(89,168,255,.35);background:#142c47;color:#c4e3ff;padding:7px 10px;border-radius:7px;font:600 11px var(--font)}
+.gallery-grid figure{display:flex;flex-direction:column}
+.gallery-grid figcaption{display:grid;gap:3px;line-height:1.55}
+.gallery-grid figcaption strong{color:#dcecff;font-size:12px}
+.gallery-grid figcaption span{color:#9eafc4;font-size:11px}
+.detail-panel .detail-grid{margin-top:16px}
+.detail-panel .detail-grid .detail-panel{background:#0d1727}
+.site-footer a:not(.brand){color:#9fcfff}
+@media(max-width:850px){.main-nav{gap:13px}.main-nav a{font-size:11px}.hero{gap:25px}.floating-chip{font-size:10px}}
+@media(max-width:700px){.site-header{height:68px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 24px 24px;background:#0b1423;border-bottom:1px solid var(--line);align-items:stretch;gap:7px}.main-nav.open{display:flex;flex-direction:column}.main-nav a{padding:9px 5px;font-size:13px}.main-nav .nav-contact,.main-nav .social-nav{padding:10px 12px}.hero{grid-template-columns:1fr;padding-top:48px;gap:15px}.hero-visual{min-height:390px}.portrait-frame{height:350px}.intro-grid,.highlight-grid{grid-template-columns:1fr;gap:25px}.section-heading{align-items:flex-start;flex-direction:column;gap:12px}.feature-grid,.detail-grid,.gallery-grid{grid-template-columns:1fr}.feature-info{align-items:flex-start;flex-direction:column}.text-link{white-space:normal}.contact-banner-inner,.footer-inner{align-items:flex-start;flex-direction:column}.banner-actions{width:100%}.banner-actions .button{flex:1}.gallery-grid img{height:auto;max-height:340px}.highlight-visual{padding:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
